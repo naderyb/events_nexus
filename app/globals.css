@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Minimalist style tweaks */
+body {
+  @apply bg-slate-950 text-slate-50 font-sans antialiased;
+}
+
+.section-container {
+  @apply max-w-4xl mx-auto px-4 sm:px-6 lg:px-0;
+}
+
