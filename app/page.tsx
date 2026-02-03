@@ -46,17 +46,17 @@ const PROGRAM_ITEMS = [
   {
     icon: "🏢",
     title: "Visite des locaux",
-    desc: "Tour complet des bureaux et espaces tech",
+    desc: "Tour complet des bureaux et espaces.",
   },
   {
     icon: "💼",
     title: "Rencontre équipes",
-    desc: "Échanges avec consultants SAP & développeurs",
+    desc: "Échanges avec des experts du CMC.",
   },
   {
     icon: "🎯",
-    title: "Présentation projets",
-    desc: "Découverte de cas clients et solutions",
+    title: "Présentation",
+    desc: "Découverte des tâches quotidiennes",
   },
   {
     icon: "💡",
@@ -872,13 +872,13 @@ export default function Page() {
                 <li className="flex items-start gap-3">
                   <span className="text-green-400 mt-1">✓</span>
                   <span>
-                    Découvrir les métiers du consulting SAP et de l'IT
+                    Découvrir les métiers du consulting
                   </span>
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-green-400 mt-1">✓</span>
                   <span>
-                    Rencontrer des consultants et développeurs expérimentés
+                    Rencontrer des consultants expérimentés
                   </span>
                 </li>
                 <li className="flex items-start gap-3">
@@ -891,7 +891,7 @@ export default function Page() {
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-green-400 mt-1">✓</span>
-                  <span>Élargir ton réseau professionnel dans la tech</span>
+                  <span>Élargir ton réseau professionnel</span>
                 </li>
               </ul>
             </div>
