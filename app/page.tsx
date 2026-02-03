@@ -687,7 +687,7 @@ export default function Page() {
                 📍 CMC Algérie • Alger
               </span>
               <span className="badge glass rounded-full px-4 py-2 text-xs font-medium text-purple-400 border border-purple-400/30">
-                📅 10 Février 2026
+                📅 Mardi 10 Février 2026
               </span>
               <span className="badge glass rounded-full px-4 py-2 text-xs font-medium text-pink-400 border border-pink-400/30">
                 ⚡ Places limitées
