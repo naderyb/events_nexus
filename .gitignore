@@ -1,0 +1,17 @@
+/node_modules
+/.github
+/.vscode
+/.next
+/dist
+.DS_Store
+
+.env
+*.log
+.idea/
+*.iml
+/build
+/out
+/cache
+/tmp
+
+next-env.d.ts
